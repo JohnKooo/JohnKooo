@@ -1,7 +1,7 @@
 # Hi 👋 I am John
 ### Software/Game Developer
 
-Over 8+ years of experience with games and 2+ education years in Software development experience. Intermediate knowledge in OOP and Unity Game Development. Adept in both Java, C# and Python programming along with hands-on project experience in development like Java and C#. Programed entire game logic in my first Game Jam event. Currently working on a personal project in Unity. *Note: If you're looking at my contributions chart and are concerned don't be, I mainly work on side branches and the main branch gets updated when I see fit.*
+Over 8+ years of experience with games and 2+ education years in Software development experience. Intermediate knowledge in OOP and Unity Game Development. Adept in both Java, C# and Python programming along with hands-on project experience in development like Java and C#. Programed entire game logic in my first Game Jam event. Currently working on a personal project in Unity. *Note: If you're looking at my contributions chart and are concerned, don't be, I mainly work on side branches and the main branch gets updated when I see fit.*
 
 ### Skills
 ![C#](./Images/CSharp.png)
